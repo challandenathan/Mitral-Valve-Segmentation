@@ -1,0 +1,33 @@
+# Data & large artifacts
+data/
+checkpoints/*
+submissions/*
+outputs/*
+!checkpoints/.gitkeep
+!submissions/.gitkeep
+!outputs/.gitkeep
+*.pkl
+*.pkl.gz
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
